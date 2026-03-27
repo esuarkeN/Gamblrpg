@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "outDir": ".test-dist/src",
+    "declaration": false,
+    "sourceMap": false
+  },
+  "include": ["src/domain/game/**/*.ts"]
+}

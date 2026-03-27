@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: gamblrpg-frontend
+spec:
+  selector:
+    app: gamblrpg-frontend
+  ports:
+    - name: http
+      port: 80
+      targetPort: 3000
+

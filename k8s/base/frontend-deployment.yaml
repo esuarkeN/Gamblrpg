@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: gamblrpg-frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: gamblrpg-frontend
+  template:
+    metadata:
+      labels:
+        app: gamblrpg-frontend
+    spec:
+      containers:
+        - name: frontend
+          image: ghcr.io/your-org/gamblrpg-frontend:latest
+          ports:
+            - containerPort: 3000
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+

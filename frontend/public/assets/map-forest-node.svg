@@ -1,0 +1,18 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="forestSky" x1="80" y1="12" x2="80" y2="148" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9DE0B5"/>
+      <stop offset="1" stop-color="#123324"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="140" height="140" rx="22" fill="url(#forestSky)"/>
+  <rect x="16" y="98" width="128" height="36" rx="12" fill="#102130" opacity=".72"/>
+  <circle cx="54" cy="72" r="24" fill="#4DAD72"/>
+  <circle cx="78" cy="56" r="28" fill="#66C58A"/>
+  <circle cx="106" cy="74" r="24" fill="#3E9362"/>
+  <path d="M52 92V118" stroke="#7E5331" stroke-width="8" stroke-linecap="round"/>
+  <path d="M80 84V118" stroke="#8A5E39" stroke-width="10" stroke-linecap="round"/>
+  <path d="M108 92V118" stroke="#704A2B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M32 118C48 108 62 106 78 112C94 118 110 116 128 106" stroke="#D6F7A0" stroke-opacity=".55" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="120" cy="38" r="8" fill="#FFF0B4" opacity=".86"/>
+</svg>

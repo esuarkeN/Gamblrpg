@@ -1,0 +1,126 @@
+generation:
+  topSeed: grass
+  leftSeed: village
+  terrainSequence:
+    - grass
+    - village
+    - town
+    - forest
+    - graveyard
+    - mountain
+  cleanupPasses: 2
+  baseWeightInfluence: 6
+  equal:
+    same: 95
+    stepDown: 3
+    stepUp: 2
+  adjacent:
+    low: 47
+    high: 49
+    innerLow: 0
+    innerHigh: 0
+    outerLow: 2
+    outerHigh: 2
+  distant:
+    low: 47
+    high: 49
+    innerLow: 2
+    innerHigh: 1
+    outerLow: 1
+    outerHigh: 1
+
+anchorInfluencePadding: 2
+anchorInfluenceWeight: 12
+
+river:
+  count: 1
+  minWidth: 1
+  maxWidth: 1
+  horizontalBias: 0.55
+  meanderChance: 0.45
+  anchorAvoidRadius: 2
+  edgePadding: 1
+
+edgeBias:
+  border:
+    mountain: 16
+    graveyard: 4
+  nearBorder:
+    mountain: 8
+  center:
+    grass: 6
+    village: 3
+
+terrains:
+  - id: 0
+    key: grass
+    label: Grass
+    baseWeight: 36
+    propChance: 0.10
+  - id: 1
+    key: forest
+    label: Forest
+    baseWeight: 28
+    propChance: 0.16
+  - id: 2
+    key: mountain
+    label: Mountain
+    baseWeight: 12
+    propChance: 0.14
+  - id: 3
+    key: town
+    label: Town
+    baseWeight: 7
+    propChance: 0.07
+  - id: 4
+    key: village
+    label: Village
+    baseWeight: 10
+    propChance: 0.09
+  - id: 5
+    key: graveyard
+    label: Graveyard
+    baseWeight: 7
+    propChance: 0.12
+
+anchors:
+  - logicalX: 0
+    logicalY: 4
+    terrain: town
+    radius: 2
+    centerProp: 6
+  - logicalX: 1
+    logicalY: 1
+    terrain: town
+    radius: 2
+    centerProp: 7
+  - logicalX: 1
+    logicalY: 3
+    terrain: village
+    radius: 1
+    centerProp: 8
+  - logicalX: 2
+    logicalY: 2
+    terrain: grass
+    radius: 1
+    centerProp: 9
+  - logicalX: 3
+    logicalY: 4
+    terrain: graveyard
+    radius: 1
+    centerProp: 10
+  - logicalX: 4
+    logicalY: 2
+    terrain: mountain
+    radius: 2
+    centerProp: 3
+  - logicalX: 4
+    logicalY: 0
+    terrain: forest
+    radius: 1
+    centerProp: 10
+  - logicalX: 5
+    logicalY: 1
+    terrain: graveyard
+    radius: 1
+    centerProp: 5

@@ -1,0 +1,24 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="citySky" x1="80" y1="12" x2="80" y2="148" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC9FF"/>
+      <stop offset="1" stop-color="#173244"/>
+    </linearGradient>
+    <linearGradient id="cityStone" x1="36" y1="48" x2="124" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7CC73"/>
+      <stop offset="1" stop-color="#AA6F25"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="140" height="140" rx="22" fill="url(#citySky)"/>
+  <rect x="16" y="92" width="128" height="42" rx="12" fill="#102130" opacity=".78"/>
+  <path d="M34 118H126" stroke="#F6D28A" stroke-opacity=".55" stroke-width="6" stroke-linecap="round"/>
+  <path d="M40 102V62L58 48V102" fill="url(#cityStone)"/>
+  <path d="M64 102V54L80 40L96 54V102" fill="url(#cityStone)"/>
+  <path d="M102 102V68L118 56V102" fill="url(#cityStone)"/>
+  <path d="M50 68H48V76H50V68Z" fill="#102130"/>
+  <path d="M74 58H70V68H74V58Z" fill="#102130"/>
+  <path d="M90 58H86V68H90V58Z" fill="#102130"/>
+  <path d="M112 74H108V82H112V74Z" fill="#102130"/>
+  <path d="M72 34L80 24L88 34" fill="#FBE6A7"/>
+  <circle cx="124" cy="36" r="10" fill="#FFE8A6" opacity=".92"/>
+</svg>
